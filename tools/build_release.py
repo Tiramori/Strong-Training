@@ -148,7 +148,7 @@ def build(workspace, output, template_root, archive_date):
             files.append({"path": path.relative_to(snapshot).as_posix(), "bytes": path.stat().st_size,
                           "sha256": digest(path), "storage": storage(path)})
     manifest = {"format_version": 1, "created_at_utc": datetime.now(timezone.utc).isoformat(),
-                "repository": "SchnappiMika/Strong-Training", "private": True,
+                "repository": "Tiramori/Strong-Training", "private": True,
                 "files": files, "original_source_files": copied, "excluded": exclusions,
                 "manifest_self_included": False,
                 "source_overrides": {"FanHua/README.md": "Original preserved in docs/HISTORICAL_FANHUA_README.md"},

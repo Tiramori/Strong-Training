@@ -37,7 +37,7 @@ f3ed7900942db70f70aa2479533c0622bf78d6b98a786a6534a1c43657b08bf9
 
 ## 2. 下载完整项目与训练产物
 
-GitHub 普通文件页面保存代码、配置、报告、逐局 CSV 和小型结果文件。完整的 `.pt`、原始 `protocol.jsonl`、更新明细和参考数据放在同一私有仓库的 [Release](https://github.com/SchnappiMika/Strong-Training/releases/tag/training-archive-20261015) 中。这样保留全部有用产物，同时避免大文件进入普通 Git 历史。仓库和附件都需要获得仓库访问权限才能下载。
+GitHub 普通文件页面保存代码、配置、报告、逐局 CSV 和小型结果文件。完整的 `.pt`、原始 `protocol.jsonl`、更新明细和参考数据放在同一私有仓库的 [Release](https://github.com/Tiramori/Strong-Training/releases/tag/training-archive-20261015) 中。这样保留全部有用产物，同时避免大文件进入普通 Git 历史。仓库和附件都需要获得仓库访问权限才能下载。
 
 | Release 附件 | 内容 |
 |---|---|
@@ -49,8 +49,8 @@ PowerShell 下载与解压示例，需要安装并登录 GitHub CLI：
 
 ```powershell
 gh auth login
-gh repo clone SchnappiMika/Strong-Training
-gh release download training-archive-20261015 --repo SchnappiMika/Strong-Training --pattern Strong-Training-full-20261015.zip --dir downloads
+gh repo clone Tiramori/Strong-Training
+gh release download training-archive-20261015 --repo Tiramori/Strong-Training --pattern Strong-Training-full-20261015.zip --dir downloads
 Expand-Archive -LiteralPath downloads/Strong-Training-full-20261015.zip -DestinationPath . -Force
 Set-Location Strong-Training
 python tools/verify_archive.py --full

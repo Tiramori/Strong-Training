@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "created_at_utc": "2026-10-15T02:14:46.641200+00:00",
-  "repository": "SchnappiMika/Strong-Training",
+  "repository": "Tiramori/Strong-Training",
   "private": true,
   "files": [
     {
@@ -25,7 +25,7 @@
     {
       "path": "docs/FILE_INDEX.md",
       "bytes": 232030,
-      "sha256": "a06e43fc604e65c9c175140f06387ca1848e11dc5fe41c91f337c74734343a0c",
+      "sha256": "1b6248958a33dbb11debd4eae1487ff59b9cbb572400990a86887c480b0608d9",
       "storage": "git"
     },
     {
@@ -6360,14 +6360,14 @@
     },
     {
       "path": "README.md",
-      "bytes": 17420,
-      "sha256": "692ec63b3844179881e344b8cb127b4707c526c598261ffeb1c7e9f9515fce26",
+      "bytes": 17408,
+      "sha256": "b5a52067872a4852aeff845d2b67619c12b909ec776e05561a2e71c27a83b634",
       "storage": "git"
     },
     {
       "path": "tools/build_release.py",
-      "bytes": 11768,
-      "sha256": "25b18723becdca3357a9888b76f46217c88340cd3e83ba6c7e3cacaca517546d",
+      "bytes": 11764,
+      "sha256": "703e66658772ed1534bf287a6ccde2a1b56f2edd999cfed9f26204617f49981b",
       "storage": "git"
     },
     {
@@ -6378,8 +6378,8 @@
     },
     {
       "path": "tools/publication_templates/build_release.py",
-      "bytes": 11768,
-      "sha256": "25b18723becdca3357a9888b76f46217c88340cd3e83ba6c7e3cacaca517546d",
+      "bytes": 11764,
+      "sha256": "703e66658772ed1534bf287a6ccde2a1b56f2edd999cfed9f26204617f49981b",
       "storage": "git"
     },
     {
@@ -6402,8 +6402,8 @@
     },
     {
       "path": "tools/publication_templates/README.project.md",
-      "bytes": 17420,
-      "sha256": "692ec63b3844179881e344b8cb127b4707c526c598261ffeb1c7e9f9515fce26",
+      "bytes": 17408,
+      "sha256": "b5a52067872a4852aeff845d2b67619c12b909ec776e05561a2e71c27a83b634",
       "storage": "git"
     },
     {
@@ -15094,6 +15094,6 @@
   "source_overrides": {
     "FanHua/README.md": "Original preserved in docs/HISTORICAL_FANHUA_README.md"
   },
-  "total_bytes": 844306265,
+  "total_bytes": 844306233,
   "training_started": false
 }
